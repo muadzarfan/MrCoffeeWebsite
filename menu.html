@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR COFFEE - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">MR COFFEE</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="rewards.html">REWARDS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="secondary-nav">
+        <ul>
+            <li><a href="menu.html?filter=all" class="filter-link" data-filter="all">ALL</a></li>
+            <li><a href="menu.html?filter=espresso" class="filter-link" data-filter="espresso">ESPRESSO</a></li>
+            <li><a href="menu.html?filter=frappe" class="filter-link" data-filter="frappe">FRAPPE</a></li>
+            <li><a href="menu.html?filter=brewed" class="filter-link" data-filter="brewed">BREWED</a></li>
+            <li><a href="menu.html?filter=local" class="filter-link" data-filter="local">LOCAL</a></li>
+            <li><a href="menu.html?filter=milk-based" class="filter-link" data-filter="milk-based">MILK BASED</a></li>
+        </ul>
+    </nav>
+
+    <section class="full-menu-section page-section">
+        <h2>OUR MENU</h2>
+        <!-- <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">MR COFFEE</button>
+            <button class="filter-btn" data-filter="espresso">Espresso</button>
+            <button class="filter-btn" data-filter="frappe">Frappe</button>
+            <button class="filter-btn" data-filter="brewed">Brewed</button>
+            <button class="filter-btn" data-filter="local">Local</button>
+            <button class="filter-btn" data-filter="milk-based">Milk Based</button>
+        </div> -->
+        <div class="coffee-grid menu-grid">
+            <div class="coffee-item" data-category="espresso">
+                <img src="images/capucino.png" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Rp.20,000</p>
+                <button class="order-btn" data-coffee-name="Cappuccino" data-coffee-price="20000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="frappe">
+                <img src="images/frape.png" alt="Latte">
+                <h3>Latte</h3>
+                <p>Rp.30,000</p>
+                <button class="order-btn" data-coffee-name="Latte" data-coffee-price="30000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="espresso">
+                <img src="images/mocha.png" alt="Mocha">
+                <h3>Mocha</h3>
+                <p>Rp.25,000</p>
+                <button class="order-btn" data-coffee-name="Mocha" data-coffee-price="25000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="brewed">
+                <img src="images/carammel.png" alt="Caramel">
+                <h3>Caramel</h3>
+                <p>Rp.28,000</p>
+                <button class="order-btn" data-coffee-name="Caramel" data-coffee-price="28000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="brewed">
+                <img src="images/Americano.png" alt="Americano">
+                <h3>Americano</h3>
+                <p>Rp.23,000</p>
+                <button class="order-btn" data-coffee-name="Americano" data-coffee-price="23000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="brewed">
+                <img src="images/icedcoffee.png" alt="Iced Coffee">
+                <h3>Iced Coffee</h3>
+                <p>Rp.15,000</p>
+                <button class="order-btn" data-coffee-name="Iced Coffee" data-coffee-price="15000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="espresso">
+                <img src="images/extrashot.png" alt="Extra Shot Coffee">
+                <h3>Extra Shot Coffee</h3>
+                <p>Rp.20,000</p>
+                <button class="order-btn" data-coffee-name="Extra Shot Coffee" data-coffee-price="20000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="milk-based">
+                <img src="images/milk-based.png" alt="Milk Based">
+                <h3>Milk Based</h3>
+                <p>Rp.15,000</p>
+                <button class="order-btn" data-coffee-name="Milk Based" data-coffee-price="15000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="local">
+                <img src="images/luak.png" alt="Luak Coffee">
+                <h3>Luak Coffee</h3>
+                <p>Rp.48,000</p>
+                <button class="order-btn" data-coffee-name="Luak Coffee" data-coffee-price="48000">ORDER</button>
+            </div>
+            <div class="coffee-item" data-category="local">
+                <img src="images/java.png" alt="Java Coffee">
+                <h3>Java Coffee</h3>
+                <p>Rp.33,000</p>
+                <button class="order-btn" data-coffee-name="Java Coffee" data-coffee-price="33000">ORDER</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-contact">
+            <p><span><img src="images/instagram.webp" alt="Instagram"></span> @MRCOFFEE.ID</p>
+            <p><span><img src="images/whatsapp.png" alt="Phone"></span> 0878-3789-2005</p>
+        </div>
+        <div class="footer-logo">MR COFFEE</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

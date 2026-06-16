@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR COFFEE - Rewards</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">MR COFFEE</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="rewards.html">REWARDS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="rewards-page-hero page-section">
+        <h2>MR COFFEE REWARDS</h2>
+        <p>Unlock exclusive benefits and delicious deals!</p>
+    </section>
+
+    <section class="download-app-section">
+        <div class="download-content">
+            <h3>Download Our App for More Rewards!</h3>
+            <p>Get exclusive offers, faster ordering, and loyalty points only on the MR COFFEE app.</p>
+            <div class="app-buttons">
+                <a href="#" target="_blank" class="app-btn">
+                    <img src="images/googleplay.png" alt="Google Play Store">
+                    <span>GET IT ON <br> Google Play</span>
+                </a>
+                <a href="#" target="_blank" class="app-btn">
+                    <img src="images/appstore.png" alt="Apple App Store">
+                    <span>Download on the <br> App Store</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="all-rewards-section">
+        <h2>Our Exclusive Rewards</h2>
+        <div class="rewards-grid">
+            <div class="reward-item">
+                <img src="images/frape.png" alt="Buy 1 Get 1 Latte">
+                <h3>Buy 1 Get 1 FREE Latte!</h3>
+                <p>Purchase any latte and get another one absolutely free. Limited time offer!</p>
+                <button class="get-reward-btn" data-reward-title="Buy 1 Get 1 FREE Latte">GET REWARD</button>
+            </div>
+            <div class="reward-item">
+                <img src="images/pastry.jpg" alt="Free Pastry">
+                <h3>Free Pastry with Any Coffee</h3>
+                <p>Enjoy a complimentary pastry of your choice when you buy any coffee drink.</p>
+                <button class="get-reward-btn" data-reward-title="Free Pastry">GET REWARD</button>
+            </div>
+            <div class="reward-item">
+                <img src="images/bhirtday.jpg" alt="Birthday Treat">
+                <h3>Birthday Special: Free Coffee!</h3>
+                <p>Celebrate your birthday with a free coffee on us! Valid on your birthday month.</p>
+                <button class="get-reward-btn" data-reward-title="Birthday Special">GET REWARD</button>
+            </div>
+            <div class="reward-item">
+                <img src="images/double.webp" alt="Loyalty Points">
+                <h3>Double Loyalty Points</h3>
+                <p>Earn double points on all purchases this week. Redeem for future discounts!</p>
+                <button class="get-reward-btn" data-reward-title="Double Loyalty Points">GET REWARD</button>
+            </div>
+            <div class="reward-item">
+                <img src="images/20%.webp" alt="New User Discount">
+                <h3>20% Off Your First App Order</h3>
+                <p>New to our app? Get 20% off your very first order placed through the app.</p>
+                <button class="get-reward-btn" data-reward-title="20% Off First Order">GET REWARD</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="appDownloadModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Get Your Reward!</h3>
+            <p id="modalRewardText">To claim this reward, please download the MR COFFEE app.</p>
+            <div class="app-buttons-modal">
+                <a href="#" target="_blank" class="app-btn">
+                    <img src="images/googleplay.png" alt="Google Play Store">
+                    <span>GET IT ON <br> Google Play</span>
+                </a>
+                <a href="#" target="_blank" class="app-btn">
+                    <img src="images/appstore.png" alt="Apple App Store">
+                    <span>Download on the <br> App Store</span>
+                </a>
+            </div>
+            <p class="modal-note">Reward will be automatically applied in the app after sign-up.</p>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-contact">
+            <p><span><img src="images/instagram.webp" alt="Instagram"></span> @MRCOFFEE.ID</p>
+            <p><span><img src="images/whatsapp.png" alt="Phone"></span> 0878-3789-2005</p>
+        </div>
+        <div class="footer-logo">MR COFFEE</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
